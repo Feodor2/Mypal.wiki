@@ -1,0 +1,10 @@
+Welcome to the Mypal wiki!
+
+[Downloading binaries](https://github.com/Feodor2/Mypal27old/wiki/Downloading-binaries)
+
+[Portable](https://github.com/Feodor2/Mypal27old/wiki/Portable)
+
+[Building from source by youself](https://github.com/Feodor2/Mypal/wiki/building-from-source)
+
+[Patches description](https://github.com/Feodor2/Mypal/wiki/patches-description)
+
