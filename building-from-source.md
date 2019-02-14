@@ -136,7 +136,6 @@ then<br/>
 **.\mach build**<br/>
 
 So it begins, if you set another destination drive building will stop with message:
-
 <details>
 <summary>skip if you did not set another drive</summary><p>
 
@@ -156,8 +155,10 @@ go to the lin 527 and put # signs, this will cancel the stupid code<br/>
 Keep then _virtualenv to not bother with this again
 
 </p></details>
-
 <br/><br/>
+
+As you may know building occupy all computer power you have, therefore you hardly can do other things. But if you really want you can sacrifice building speed by the option inside mizconfig: **mk_add_options MOZ_MAKE_FLAGS="-j1"**
+Yes it will build long time but for example you can play heavy 3d game in the same time.
 
 If you get error you can look for details in D:\dev\uxp.32\.mozbuild\last_log.json<br/>
 That's all for now, happy building...
