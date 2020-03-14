@@ -21,11 +21,15 @@ Download, unpack or mount iso.
 You may want to know that is more recent version of EWDK was released, but it has 12G size, i shall try it eventually, if possible to cut redundant shit from there.
 [EWDK for Windows 10, version 1809](https://software-download.microsoft.com/download/pr/EWDK_rs5_release_17763_180914-1434.iso)
 
+_I tried it, build failed, and i did not want bother with that_
+
+I concerned with mingw compiler more. I started use [that](https://sourceforge.net/projects/mingw-w64/files/) i686-win32-dwarf version, can use it on winxp.
+
 ### DirectX SDK
-Download [june 2010](https://www.softpedia.com/get/Programming/SDK-DDK/DirectX-Software-Development-Kit.shtml) and install
+Download [june 2010](https://www.freewarefiles.com/SoftPerfect-RAM-Disk-Download-Page-94028.html) and install
 
 ### Mozilla build tools
-i use version [3.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-Latest.exe).
+i use version [3.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-3.2.exe). But for building on winxp the latest version is [2.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-2.2.0.exe)
 You are to craft own bat file for use with alternate compiler. Write your actual paths there and put inside MozillaBuild floder (C:\mozilla-build\)
 
 <details>
@@ -60,15 +64,17 @@ set  "UniversalCRTSdkDir=%WDKContentRoot%"
    ```
 </p></details>
 
+_There is andother file for mingw, look the issue #126_
+
 ### Other software
 For virtual drive [SoftPerfect RAM drive free](https://www86.zippyshare.com/v/tB0mFmTU/file.html)
 
 
 ## Source
 This command points to download source code with all commits, useful when you want cancel commits.<br/>
-**C:\dev\git\bin\git clone https://github.com/MoonchildProductions/UXP.git**<br/>
+**C:\dev\git\bin\git clone https://github.com/Feodor2/Mypal.git**<br/>
 This command points to download only actual release code without history, the point is less traffic usage.<br/>
-**C:\dev\git\bin\git clone -b Pale_Moon-release --depth 1 https://github.com/MoonchildProductions/UXP.git**<br/>
+**C:\dev\git\bin\git clone -b Pale_Moon-release --depth 1 https://github.com/Feodor2/Mypal.git**<br/>
 
 ## Building
 
@@ -120,11 +126,18 @@ WIN_UCRT_REDIST_DIR="C:/dev/WinKits/8.1/Redist/ucrt/DLLs/x86"
    ```
 </p></details>
 
-<br/><br/><br/>
+<br/>
 
-You can do this if you want stable release, otherwise you will build unstable version.<br/>
-**C:\dev\git\bin\git checkout Pale_Moon-release -f**<br/>
-And apply pathces too<br/>
+_There is andother file for mingw, look the issue #126_
+
+<br/><br/>
+
+Do this if you want stable release<br/>
+**C:\dev\git\bin\git checkout Mypal_Release -f** or<br/>
+**C:\dev\git\bin\git checkout Centaury_Release -f**<br/>
+otherwise you will build unstable version.<br/>
+And pay attention on ac_add_options --enable-application=  which is **application/basilisk** or **application/palemoon**<br/>
+If you are to apply pathces use a command<br/>
 **C:\dev\git\bin\git apply --ignore-whitespace \<patch file\>**<br/>
 
 Next launch your bat file inside mozillabuild<br/>
@@ -136,6 +149,7 @@ then<br/>
 **.\mach build**<br/>
 
 So it begins, if you set another destination drive building will stop with message:
+_(The error will be fixed soon)_
 <details>
 <summary>skip if you did not set another drive</summary><p>
 
