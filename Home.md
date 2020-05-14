@@ -6,7 +6,7 @@ Welcome to the Mypal wiki!
 
 [Portable](https://github.com/Feodor2/Mypal27old/wiki/Portable)
 
-[Building from source by youself](https://github.com/Feodor2/Mypal/wiki/building-from-source)
+[Building from source by youself](https://github.com/Feodor2/Mypal/wiki/building-from-the-source)
 
 [Patches description](https://github.com/Feodor2/Mypal/wiki/patches-description)
 
