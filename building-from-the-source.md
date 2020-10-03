@@ -26,7 +26,7 @@ _I tried it, build failed, and i did not want bother with that_
 I concerned with mingw compiler more. I started use [that](https://sourceforge.net/projects/mingw-w64/files/) i686-win32-dwarf version, can use it on winxp.
 
 ### DirectX SDK
-Download [june 2010](https://www.freewarefiles.com/SoftPerfect-RAM-Disk-Download-Page-94028.html) and install
+Download [june 2010](https://archive.org/details/dxsdk_jun10) and install
 
 ### Mozilla build tools
 i use version [3.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-3.2.exe). But for building on winxp the latest version is [2.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-2.2.0.exe)
@@ -67,7 +67,7 @@ set  "UniversalCRTSdkDir=%WDKContentRoot%"
 _There is andother file for mingw, look the issue #126_
 
 ### Other software
-For virtual drive [SoftPerfect RAM drive free](https://www86.zippyshare.com/v/tB0mFmTU/file.html)
+For virtual drive [SoftPerfect RAM drive free](https://www.freewarefiles.com/SoftPerfect-RAM-Disk-Download-Page-94028.html)
 
 
 ## Source
