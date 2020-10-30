@@ -1,5 +1,7 @@
 Welcome to the Mypal wiki!
 
+[To fix bad fonts](https://github.com/Feodor2/Mypal/wiki/To-fix-bad-fonts)
+
 [Downloading binaries](https://github.com/Feodor2/Mypal27old/wiki/Downloading-binaries)
 
 [Languages](https://github.com/Feodor2/Mypal/wiki/Languages)
