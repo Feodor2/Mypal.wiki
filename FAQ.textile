@@ -1,4 +1,4 @@
-Q What version of Firefox is MyPal based on?
+Q  What version of Firefox is MyPal based on?
 A 52
 
 Q Why addons from the addons.mozilla.org do not work?
