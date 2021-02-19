@@ -1,5 +1,5 @@
-Q<&nbsp><&nbsp>What version of Firefox is MyPal based on?   
-A<&nbsp><&nbsp>52      
+Q<&nbsp;><&nbsp;>What version of Firefox is MyPal based on?   
+A<&nbsp;><&nbsp;>52      
 
 
 Q Why addons from the addons.mozilla.org do not work?   
