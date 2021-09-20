@@ -1,2 +1,2 @@
 Languages of the palemoon, which downloaded from the palemoon site do not match, you are to install mypal languages<br/>
-Here look [there](https://github.com/Feodor2/Mypal/issues/111)
+Here look [there](https://web.archive.org/web/20201107143135/https://github.com/Feodor2/Mypal/issues/111)
